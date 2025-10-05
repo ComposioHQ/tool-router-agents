@@ -1,0 +1,27 @@
+{
+  "name": "tool-router-agents",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "content-generator": "tsx agents/content_generator.ts",
+    "customer-service": "tsx agents/customer_service_agent.ts",
+    "developer": "tsx agents/developer_agent.ts",
+    "twitter-lead-gen": "tsx agents/twitter_lead_gen_agent.ts",
+    "deep-research": "tsx agents/deep_research_agent.ts",
+    "fullstack-dev": "tsx agents/fullstack_developer_agent.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Tool Router Agents built with Claude Agent SDK and Composio",
+  "dependencies": {
+    "@composio/core": "0.1.53",
+    "@anthropic-ai/claude-agent-sdk": "latest",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
